@@ -34,5 +34,4 @@ $ cd rtos-wot
 ```
 $ cd examples/blink
 $ make
-$ make flash ESPPORT=[tty device]
 ```
