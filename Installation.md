@@ -19,6 +19,11 @@ $ cd esp-open-sdk
 
 ```
 $ make STANDALONE=n
+```
+
+將 toolchain 路徑加入 ```PATH```:
+
+```
 $ export PATH=/home/ubuntu/esp-open-sdk/xtensa-lx106-elf/bin:$PATH
 ```
 
