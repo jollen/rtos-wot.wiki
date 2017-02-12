@@ -43,4 +43,4 @@ $ make
 
 ## Resources
 
-* To skip step 1 to 3, https://static.moko365.com/misc/esp-open-sdk_ubuntu-14.04.tar.gz
+* To skip step 1 to 3, https://cloud.moko365.com/misc/esp-open-sdk_ubuntu-14.04.tar.gz
