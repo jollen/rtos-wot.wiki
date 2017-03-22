@@ -24,3 +24,30 @@ tmr.alarm(0, 3000, 1, function()
     print(buf)
 end)
 ```
+
+## HTTP Server
+
+```
+-- Create a server
+-- and set 30s time out for a inactive client
+sv = net.createServer(net.TCP, 30)
+
+-- Server listen on 80
+-- Print HTTP headers to console
+sv:listen(80,function(c)  
+    c:on("receive", function(conn, payload)
+        print(payload)
+
+        if (string.find(payload, "/1/quality") ~= nil) then
+            buf = "HTTP/1.1 200 OK\n\n" ..
+                  "{" ..
+                  "\"quality\":" ..
+                  adc.read(0) ..
+                  "}"
+            conn:send(buf)
+        end
+        
+        conn:close()
+    end)
+end)
+```
