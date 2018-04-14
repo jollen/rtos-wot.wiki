@@ -8,7 +8,7 @@
 esptool.py -p /dev/cu.SLAB_USBtoUART --baud 115200 write_flash -fs 32m -fm dio -ff 40m 0x20000 ./0x20000.bin 0x00000 ./0x00000.bin
 ```
 
-## Flash ESP8266
+## Flash Bootloader & Factory Reset
 
 ```
 # Wio Link (74880 BPS)
