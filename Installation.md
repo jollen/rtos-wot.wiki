@@ -41,6 +41,17 @@ $ cd examples/blink
 $ make
 ```
 
-## Resources
+# 安裝 Tools
+
+```
+$ git clone https://github.com/pyserial/pyserial.git
+$ cd pyserial/
+$ python setup.py install
+$ git clone https://github.com/espressif/esptool.git
+$ cd esptool/
+$ python setup.py install
+```
+
+# Resources
 
 * To skip step 1 to 3, https://cloud.moko365.com/misc/esp-open-sdk-ubuntu_14.04.tar.gz
