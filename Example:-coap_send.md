@@ -17,13 +17,19 @@
 # Lab
 
 ```
-    /* clock tick type */
-    portTickType xLastWakeTime;
+/* clock tick type */
+portTickType xLastWakeTime;
 ```
 
 ```
-            // Transmit
-            xLastWakeTime = xTaskGetTickCount();
-            ret = write(s, state->transaction->packet, state->transaction->packet_len);
-            xLastWakeTime = xTaskGetTickCount() - xLastWakeTime;
+xLastWakeTime = xTaskGetTickCount();
+.
+.
+.
+xLastWakeTime = xTaskGetTickCount() - xLastWakeTime;
+```
+
+```
+hostent = gethostbyname(host);
+printf("hostent:h_addrtype = %d\n", hostent->h_addrtype);
 ```
