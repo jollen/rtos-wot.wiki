@@ -20,3 +20,10 @@
     /* clock tick type */
     portTickType xLastWakeTime;
 ```
+
+```
+            // Transmit
+            xLastWakeTime = xTaskGetTickCount();
+            ret = write(s, state->transaction->packet, state->transaction->packet_len);
+            xLastWakeTime = xTaskGetTickCount() - xLastWakeTime;
+```
