@@ -13,3 +13,10 @@
 * 55548dd35200c3917f000159
 * 555ad9238a836a9a0200001b
 * 555ad9e6c127c0ff02000005
+
+# Lab
+
+```
+    /* clock tick type */
+    portTickType xLastWakeTime;
+```
