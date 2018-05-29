@@ -2,17 +2,30 @@
 ## CoAP Client
 
 ```
--- Configure the ESP as a station (client)
-wifi.setmode(wifi.STATION)  
-wifi.sta.config("EZSTAY", "25559333")  
-wifi.sta.autoconnect(1)
 -- Print IP address
 ip = wifi.sta.getip()  
 print(ip)
+
+-- Configure the ESP as a station (client)
+wifi.setmode(wifi.STATION)  
+station_cfg={}
+station_cfg.ssid="JY"
+station_cfg.pwd="1234567654321"
+station_cfg.save=true
+wifi.sta.config(station_cfg)
+wifi.sta.autoconnect(1)
+
+-- Print IP address
+ip = wifi.sta.getip()  
+print(ip)
+
 -- Create a CoAP client
 cc = coap.Client()
+
 -- Make a POST request
-uri="coap://172.20.10.4:3000/object/123123123/send"
+-- Visit https://wotcity.com
+uri="coap://wot.city:8147/object/5550937980d51931b3000009/send"
+
 tmr.alarm(0, 3000, 1, function() 
     buf = 
           "{" ..
@@ -20,7 +33,7 @@ tmr.alarm(0, 3000, 1, function()
           adc.read(0) ..
           "}"
     
-    cc:post(uri, buf)
+    cc:post(coap.CON, uri, buf)
     print(buf)
 end)
 ```
