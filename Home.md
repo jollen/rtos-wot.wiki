@@ -1,7 +1,8 @@
 ## NodeMCU 開發環境
 
 * IDE: https://esp8266.ru/esplorer/
-* Firmware: https://nodemcu.readthedocs.io/en/master/en/build/
+* Build Firmware Online (recommended): https://nodemcu-build.com/
+* Build Firmware Offline (advanced): https://nodemcu.readthedocs.io/en/master/en/build/
 
 ## Firmware Update: esptool 
 
