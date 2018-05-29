@@ -10,6 +10,14 @@
 
 ## Flash Firmware
 
+NodeMCU firmware:
+
+```
+esptool.py --port /dev/cu.SLAB_USBtoUART write_flash -fm dio -fs 32m 0x00000 nodemcu-master-8-modules-2018-05-29-06-53-15-float.bin
+```
+
+General firmware:
+
 ```
 esptool.py -p /dev/cu.SLAB_USBtoUART --baud 115200 write_flash -fs 32m -fm dio -ff 40m 0x20000 ./0x20000.bin 0x00000 ./0x00000.bin
 ```
